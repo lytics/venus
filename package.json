@@ -30,7 +30,8 @@
       "@types/react": "19.2.14",
       "@types/react-dom": "19.2.3",
       "hast-util-from-html>parse5": "^8.1.1",
-      "hast-util-raw>parse5": "^8.1.1"
+      "hast-util-raw>parse5": "^8.1.1",
+      "three-stdlib>fflate": "^0.8.4"
     }
   }
 }
